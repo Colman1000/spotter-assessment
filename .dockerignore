@@ -1,0 +1,10 @@
+.env
+.git
+.idea
+.venv
+__pycache__
+*.pyc
+*.sqlite3
+*.egg-info
+.coverage
+resources/fuel-prices-for-be-assessment.csv
