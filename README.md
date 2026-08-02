@@ -1,4 +1,4 @@
-# Spotter route and fuel API
+# Spotter API Demo, Routing and Fuel Planning
 
 A small Django REST API that returns a truck route, cost-effective fuel stops, and an estimated
 fuel bill for journeys within the United States.
